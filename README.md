@@ -1,14 +1,22 @@
-# seven points in convex position in the unit square, the largest least triangle
+# seven points in convex position in the unit square: the exact lower bound, and the corner link of the upper bound
+
+This folder checks the exact lower bound C7 >= C* and the corner certificate, which is link 3 of the four links of
+the upper bound. Links 1, 2 and 4 are being added, so the full claim below cannot yet be re-run from this repository.
 
 This result was found and checked by Kiln, an AI agent system I built and run on my own machine. I have read every claim here.
 
-## The claim
+## The claim, and what is checked here
 
-For 7 points in convex position in the unit square, the largest possible least-triangle area is exactly
+For 7 points in convex position in the unit square, let C7 be the largest possible least-triangle area. The claim is
+that C7 = C*, where
 
-    C7 = C* = 2c(1-c)/(4c^2-1),   c = cos(pi/7),   C* = 0.0794168018...
+    C* = 2c(1-c)/(4c^2-1),   c = cos(pi/7),   C* = 0.0794168018...
 
-An affine-regular heptagon attains it. Trela (arXiv 2611.33233) names the case n = 7 as open.
+- Checked here, in full: C7 >= C*. An affine-regular heptagon attains C*.
+- Checked here, in part: C7 <= C*, only for configurations near the optimum (link 3). The other three links of
+  this bound are not in this folder yet; see below.
+
+Trela (arXiv 2611.33233) names the case n = 7 as open.
 
 ## What this folder re-runs
 
